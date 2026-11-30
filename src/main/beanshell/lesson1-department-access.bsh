@@ -1,0 +1,19 @@
+String username ="maya";
+String department="HR";
+String status = "INACTIVE";
+
+if(department.equals("IT")){
+    System.out.println("IT Access Required!");
+} else if(department.equals("Finance")){
+    System.out.println("Finance Access Required!!");
+} else{
+    System.out.println("Standard Access Required!!");
+}
+ if(!status.equals("ACTIVE")){
+    System.out.println("Account Inactive");
+
+ }
+
+System.out.println("Username :"+username);
+System.out.println("Department :"+department);
+System.out.println("Status :"+status);

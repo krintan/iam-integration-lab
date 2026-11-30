@@ -1,0 +1,22 @@
+/* Simulating an IdentityIQ Identity object
+String employeeName = "Maya Patel";
+String department = "IT";
+String employmentStatus = "ACTIVE";
+
+// Read identity information
+System.out.println("Employee: " + employeeName);
+System.out.println("Department: " + department);
+System.out.println("Employment Status: " + employmentStatus);*/
+
+// Simulated identity attributes
+Map identityAttributes = new HashMap();
+
+identityAttributes.put("department", "IT");
+identityAttributes.put("employmentStatus", "ACTIVE");
+
+// Simulate retrieving attributes from an identity
+String department = (String) identityAttributes.get("department");
+String status = (String) identityAttributes.get("employmentStatus");
+
+System.out.println("Department: " + department);
+System.out.println("Status: " + status);
